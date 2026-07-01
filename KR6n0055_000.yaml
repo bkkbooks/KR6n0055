@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6n0055/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 唯識二十論
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T31/T31n1590.xml
+    old_id: T31n1590
+hash: sha256:f906dea612970ac8bfb0218181b85d6c45b6fa9597ad5720527680497e94c293

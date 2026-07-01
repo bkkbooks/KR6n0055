@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6n0055/T/v1
+canonical_location: https://kanripo.org/bkk/KR6n0055/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 唯識二十論
+  identifiers:
+    krp: KR6n0055
+    cbeta: T31n1590
+    cbeta_old_id: T31n1590
+    authorityid: CA0003317
+    json_key: T1590
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T31/T31n1590.xml
+    old_id: T31n1590
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0055_000-T.yaml, hash: 'sha256:f906dea612970ac8bfb0218181b85d6c45b6fa9597ad5720527680497e94c293'}
+  - {seq: 1, filename: KR6n0055_001-T.yaml, hash: 'sha256:2fd2dc83b374b511abedbf84667326cfc55c965e413078dee1d040310bc2a369'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6n0055_000-T.markers.yaml, hash: 'sha256:b79d2342e478d8c934dd736a5285fc4cacb51d910dfc908740aec1dd87497e70'}
+  - {seq: 1, role: markers, filename: assets/KR6n0055_001-T.markers.yaml, hash: 'sha256:13a47438f0131885d02461a891819a99c069b913e1b1cad159b192904e260b01'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6n0055_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3641
+  label: 唯識二十論一卷
+  type: juan
+  level: 1
+hash: sha256:79d4fa9f73f23a28911a41e0797d5a7d6f3db5b6d4531dbba372c4f9716b3976
