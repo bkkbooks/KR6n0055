@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6n0055_000.yaml, hash: 'sha256:f906dea612970ac8bfb0218181b85d6c45b6fa9597ad5720527680497e94c293'}
-  - {seq: 1, filename: KR6n0055_001.yaml, hash: 'sha256:e18e98b460563e4fd4eb718c14d983def8691d127ded1dfd792485f5e7e31916'}
+  - {seq: 1, filename: KR6n0055_001.yaml, hash: 'sha256:2fd2dc83b374b511abedbf84667326cfc55c965e413078dee1d040310bc2a369'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6n0055_001.markers.yaml, hash: 'sha256:337df6d5a5044e93d7a1667c56e8605c6fc2cc0ea1e497d5003be391a7ef157a'}
+  - {seq: 0, role: markers, filename: assets/KR6n0055_000.markers.yaml, hash: 'sha256:9b142c84a9d13baff410de67770f160b22691daf431ed2c4793d2d84779ad01b'}
+  - {seq: 1, role: markers, filename: assets/KR6n0055_001.markers.yaml, hash: 'sha256:83d192433746a26166b65f58f3536e26f718525fef307a7aced63678b9c3427b'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 唯識二十論一卷
   type: juan
   level: 1
-hash: sha256:dc005eea6e5f39f9bfdab736d899b07ee24b2507d0597c738cea0dbe5247c137
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:f1f4f3f4201381e8a9c107fb0c315681a47f68788bdf5da328d7ab0dc89ae78a
