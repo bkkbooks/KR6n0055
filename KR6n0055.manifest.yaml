@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6n0055/v1
 canonical_location: https://kanripo.org/bkk/KR6n0055/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 唯識二十論
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6n0055_000.yaml, hash: 'sha256:f906dea612970ac8bfb0218181b85d6c45b6fa9597ad5720527680497e94c293'}
-  - {seq: 1, filename: KR6n0055_001.yaml, hash: 'sha256:2fd2dc83b374b511abedbf84667326cfc55c965e413078dee1d040310bc2a369'}
+  - {seq: 1, filename: KR6n0055_001.yaml, hash: 'sha256:8b94fd42358bf1413efe6598ace214c8e6fafee03a2558cdcff3d6c47afe8d09'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6n0055_000.markers.yaml, hash: 'sha256:9b142c84a9d13baff410de67770f160b22691daf431ed2c4793d2d84779ad01b'}
-  - {seq: 1, role: markers, filename: assets/KR6n0055_001.markers.yaml, hash: 'sha256:83d192433746a26166b65f58f3536e26f718525fef307a7aced63678b9c3427b'}
+  - {seq: 1, role: markers, filename: assets/KR6n0055_001.markers.yaml, hash: 'sha256:068e6412faf4b93ab25517ba32896cd9ff6e9246e00eaba3163c9c460c1a3980'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 唯識二十論一卷
   type: juan
   level: 1
-hash: sha256:f1f4f3f4201381e8a9c107fb0c315681a47f68788bdf5da328d7ab0dc89ae78a
+hash: sha256:c06e72563b739b5cb8f4361a94d98c64e53155ed1cd7208eb0ae87a8cca123c3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
